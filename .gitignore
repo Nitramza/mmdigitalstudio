@@ -43,3 +43,13 @@ next-env.d.ts
 # Datos del proyecto
 /recursos
 .github/
+
+.claude/
+.claude/handoff/
+CLAUDE.md
+
+# Guía personal (no versionar)
+GUIA_DEL_SITIO.md
+
+# Recursos de trabajo (no versionar)
+recursos/
