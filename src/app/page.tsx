@@ -423,7 +423,7 @@ export default function Home() {
       <Snow />
       <section className="hero">
         <h1>
-          &ldquo;Is <span>coming</span>&rdquo;
+          &ldquo;It&rsquo;s <span>coming</span>&rdquo;
         </h1>
       </section>
 
