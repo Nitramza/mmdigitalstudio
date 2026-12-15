@@ -48,7 +48,7 @@ export function Contact() {
                 </span>
               </a>
               <a
-                href="#servicios"
+                href="#proceso"
                 className="inline-flex min-h-11 items-center text-small font-medium text-on-primary/80 underline decoration-on-primary/30 underline-offset-[6px] transition-colors hover:text-on-primary hover:decoration-accent"
               >
                 {copy.secondaryCta}

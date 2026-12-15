@@ -60,7 +60,7 @@ export function Services() {
                 {s.text}
               </p>
             </div>
-            <ul aria-label={`Áreas de ${s.title}`} className="mt-10 flex flex-wrap gap-2">
+            <ul aria-label={`${copy.tagsLabel} ${s.title.toLowerCase()}`} className="mt-10 flex flex-wrap gap-2">
               {s.tags.map((t) => (
                 <li
                   key={t}

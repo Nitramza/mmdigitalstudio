@@ -13,7 +13,7 @@ export function Footer() {
           <p className="mt-3 max-w-[36ch] text-small text-muted">{site.footer.description}</p>
         </div>
 
-        <nav aria-label={site.footer.navTitle} className="md:col-span-3">
+        <nav aria-label={site.footer.navLabel} className="md:col-span-3">
           <p className="mb-3 text-eyebrow font-medium text-accent-ink uppercase">{site.footer.navTitle}</p>
           <ul className="flex flex-col">
             {navItems.map((item) => (

@@ -52,10 +52,10 @@ export function Hero() {
 
         <motion.div
           variants={staggerItem}
-          className="mt-10 grid max-w-5xl grid-cols-1 gap-8 md:mt-12 md:grid-cols-[minmax(0,1fr)_auto] md:items-end md:gap-16"
+          className="mt-10 flex max-w-[46ch] flex-col gap-8 md:mt-12"
         >
           <p className="max-w-[46ch] text-lead text-muted">{site.hero.text}</p>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className="flex flex-wrap items-center justify-start gap-x-6 gap-y-3">
             <a
               href="#contacto"
               className="group inline-flex min-h-12 items-center gap-3 rounded-full bg-primary px-7 text-body font-medium text-on-primary transition-colors hover:bg-primary-hover"
