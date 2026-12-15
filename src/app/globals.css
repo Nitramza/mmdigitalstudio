@@ -1,96 +1,11 @@
 @import "tailwindcss";
 
-/* Paleta navideña 60-30-10 (4 colores) */
-:root {
-  --bg: #f5f3ee;        /* 60% fondo crema */
-  --ink: #1e4d2b;       /* 30% verde pino: texto y superficies */
-  --primary: #c8102e;   /* 7% rojo: acento principal */
-  --support: #e0b33a;   /* 3% dorado: detalles */
-}
-
 @theme inline {
-  --color-background: var(--bg);
-  --color-foreground: var(--ink);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-* { box-sizing: border-box; }
-
-html {
-  min-width: 320px;
-  font-size: clamp(16px, 0.5vw + 14px, 22px);
+  --color-background: #ffffff;
+  --color-foreground: #171717;
 }
 
 body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font-geist-sans), sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-
-.pixel-page {
-  min-height: 100dvh;
-  width: 100%;
-  max-width: 1600px;
-  margin: 0 auto;
-  padding: 2.5rem 1.5rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-}
-
-.hero {
-  text-align: center;
-}
-
-.hero h1 {
-  margin: 0;
-  font-family: var(--font-pixelify), sans-serif;
-  font-size: clamp(2.55rem, 7.65vw, 7.65rem);
-  font-weight: 500;
-  line-height: 1;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-}
-
-.hero h1 span {
-  background: var(--primary);
-  color: var(--bg);
-  padding: 0 0.12em;
-}
-
-.scene {
-  width: min(300px, 100%);
-  aspect-ratio: 4 / 3;
-  margin: 0;
-}
-
-.pixel-scene {
-  display: block;
-  width: 100%;
-  height: 100%;
-  image-rendering: pixelated;
-}
-
-.snow {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.site-footer {
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  opacity: 0.6;
-}
-
-@media (max-width: 640px) {
-  .pixel-page { padding: 1.5rem 1rem; gap: 1.5rem; }
+  background: var(--color-background);
+  color: var(--color-foreground);
 }
