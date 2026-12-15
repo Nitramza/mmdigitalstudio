@@ -1,11 +1,90 @@
 @import "tailwindcss";
 
+/* Sistema cromático 60-30-10, cuatro colores semánticos. Tema oscuro tipo cielo nocturno. */
+:root {
+  --bg: #0b1826;          /* 60% dominante: azul noche */
+  --card: #122236;        /* 30% superficies */
+  --primary: #e6edf5;     /* 7% acento primario: CTAs y estados activos (marfil) */
+  --primary-hover: #ffffff;
+  --on-primary: #0b1826;
+  --accent: #c9a774;      /* 3% acento secundario: líneas, puntos, México */
+  --accent-ink: #d9b98a;  /* bronce para texto pequeño: AA sobre fondo y superficie */
+  --ink: #e6edf5;         /* texto principal */
+  --muted: #9aa9bb;       /* texto secundario: AA sobre fondo y superficie */
+  --border: #22344b;
+
+  /* Ritmo vertical entre secciones */
+  --section-y: clamp(5rem, 4rem + 5vw, 9rem);
+}
+
 @theme inline {
-  --color-background: #ffffff;
-  --color-foreground: #171717;
+  --color-background: var(--bg);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Escala tipográfica fluida en rem. Uso: text-display, text-h2, text-h3, text-lead, text-body, text-small, text-eyebrow. */
+  --text-display: clamp(2.6rem, 1.6rem + 4.2vw, 6.25rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  --text-h2: clamp(2rem, 1.45rem + 2.3vw, 3.75rem);
+  --text-h2--line-height: 1.06;
+  --text-h2--letter-spacing: -0.03em;
+  --text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.75rem);
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.015em;
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem);
+  --text-lead--line-height: 1.6;
+  --text-body: 1rem;
+  --text-body--line-height: 1.65;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.5;
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow--line-height: 1.4;
+  --text-eyebrow--letter-spacing: 0.14em;
+}
+
+/* Tipografía fluida para monitores 2K y 4K. Escalas en rem, nunca px fijos. */
+html {
+  font-size: clamp(16px, 0.5vw + 14px, 22px);
+  scroll-behavior: smooth;
+  /* Compensa la navbar fija al saltar a un ancla */
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--color-background);
-  color: var(--color-foreground);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* Foco visible y consistente para teclado. */
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* Sobre fondo azul marino el anillo cambia a blanco. */
+.on-primary :where(a, button):focus-visible {
+  outline-color: var(--on-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
